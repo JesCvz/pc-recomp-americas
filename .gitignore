@@ -1,0 +1,8 @@
+build/
+out/
+.vs/
+.vscode/
+.cache/
+GDK/
+*.user
+*.suo
